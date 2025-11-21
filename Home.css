@@ -21,7 +21,7 @@ body {
   padding: 0 1.5rem;
 }
 
-/* ========== NAVBAR ========== */
+/* NAVBAR */
 nav {
   background-color: #ede7f6;
   display: flex;
@@ -33,7 +33,7 @@ nav {
   z-index: 1000;
 }
 
-/* Left Section (Logo + Title) */
+/* (Logo + Title) */
 .nav_top {
   display: flex;
   align-items: center;
@@ -60,7 +60,7 @@ nav {
   margin-left: 10px;
 }
 
-/* Right Section (Menu Links) */
+/* (Menu Links) */
 .nav_bottom {
   display: flex;
   justify-content: center;
